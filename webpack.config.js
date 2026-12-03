@@ -169,19 +169,6 @@ module.exports = (env) => {
         },
       }),
     ],
-    devServer: {
-      compress: true,
-      historyApiFallback: true,
-      open: true,
-      client: {
-        overlay: {
-          errors: true,
-          warnings: false,
-          runtimeError: true,
-        },
-      },
-      static: "./dist",
-    },
     optimization: {
       minimize: true,
       minimizer: [
